@@ -1,0 +1,546 @@
+{
+ "tickets": [
+  {
+   "intent": "cancel_order",
+   "category": "ORDER",
+   "text": "I want assistance canceling order {{Order Number}}"
+  },
+  {
+   "intent": "cancel_order",
+   "category": "ORDER",
+   "text": "can you help me canceling order {{Order Number}}?"
+  },
+  {
+   "intent": "cancel_order",
+   "category": "ORDER",
+   "text": "what do I have to do to cancel order {{Order Number}}?"
+  },
+  {
+   "intent": "change_order",
+   "category": "ORDER",
+   "text": "I have to remove an item from order {{Order Number}}"
+  },
+  {
+   "intent": "change_order",
+   "category": "ORDER",
+   "text": "help me change something of order {{Order Number}}"
+  },
+  {
+   "intent": "change_order",
+   "category": "ORDER",
+   "text": "I have to add something to order {{Order Number}}"
+  },
+  {
+   "intent": "change_shipping_address",
+   "category": "SHIPPING",
+   "text": "can ya help me modify the shipping address"
+  },
+  {
+   "intent": "change_shipping_address",
+   "category": "SHIPPING",
+   "text": "I have entered a wrong delivery address"
+  },
+  {
+   "intent": "change_shipping_address",
+   "category": "SHIPPING",
+   "text": "where do I correct my address?"
+  },
+  {
+   "intent": "check_cancellation_fee",
+   "category": "CANCEL",
+   "text": "where do I check the early exit charges?"
+  },
+  {
+   "intent": "check_cancellation_fee",
+   "category": "CANCEL",
+   "text": "assistance checking the withdrawal penalties"
+  },
+  {
+   "intent": "check_cancellation_fee",
+   "category": "CANCEL",
+   "text": "check the withdrawal fees"
+  },
+  {
+   "intent": "check_invoice",
+   "category": "INVOICE",
+   "text": "can uhelp me taking a quick look at my invoice #37777"
+  },
+  {
+   "intent": "check_invoice",
+   "category": "INVOICE",
+   "text": "how can I give a quick look at my bills from {{Person Name}}?"
+  },
+  {
+   "intent": "check_invoice",
+   "category": "INVOICE",
+   "text": "can uhelp me take a quick look at my invoice #00108"
+  },
+  {
+   "intent": "check_payment_methods",
+   "category": "PAYMENT",
+   "text": "I have to list your accepted payment methods, I need help"
+  },
+  {
+   "intent": "check_payment_methods",
+   "category": "PAYMENT",
+   "text": "want help to see the available payment modalities"
+  },
+  {
+   "intent": "check_payment_methods",
+   "category": "PAYMENT",
+   "text": "i want help to check ur accepted payment methods"
+  },
+  {
+   "intent": "check_refund_policy",
+   "category": "REFUND",
+   "text": "help seeing under what circumstances can I request refunds"
+  },
+  {
+   "intent": "check_refund_policy",
+   "category": "REFUND",
+   "text": "in what situations can I ask to be reimbursed?"
+  },
+  {
+   "intent": "check_refund_policy",
+   "category": "REFUND",
+   "text": "help me see in what cases can I ask to be reimbursed"
+  },
+  {
+   "intent": "complaint",
+   "category": "FEEDBACK",
+   "text": "lodging consumer claim against your company"
+  },
+  {
+   "intent": "complaint",
+   "category": "FEEDBACK",
+   "text": "can you help me lodging a complaint against your company?"
+  },
+  {
+   "intent": "complaint",
+   "category": "FEEDBACK",
+   "text": "I want help to lodge a consumer claim"
+  },
+  {
+   "intent": "contact_customer_service",
+   "category": "CONTACT",
+   "text": "anybody available in customer support"
+  },
+  {
+   "intent": "contact_customer_service",
+   "category": "CONTACT",
+   "text": "can you help me talking with customer assistance?"
+  },
+  {
+   "intent": "contact_customer_service",
+   "category": "CONTACT",
+   "text": "I have got to contact customer assistance, I need help"
+  },
+  {
+   "intent": "contact_human_agent",
+   "category": "CONTACT",
+   "text": "transfer to me an agent"
+  },
+  {
+   "intent": "contact_human_agent",
+   "category": "CONTACT",
+   "text": "assistance to talk to an agent"
+  },
+  {
+   "intent": "contact_human_agent",
+   "category": "CONTACT",
+   "text": "I want assistance contacting an agent"
+  },
+  {
+   "intent": "create_account",
+   "category": "ACCOUNT",
+   "text": "can ya help me to create a platinum account for my fiance"
+  },
+  {
+   "intent": "create_account",
+   "category": "ACCOUNT",
+   "text": "information about opening {{Account Category}} accounts"
+  },
+  {
+   "intent": "create_account",
+   "category": "ACCOUNT",
+   "text": "i have problems with opening a freemium account"
+  },
+  {
+   "intent": "delete_account",
+   "category": "ACCOUNT",
+   "text": "problem with {{Account Category}} account removals"
+  },
+  {
+   "intent": "delete_account",
+   "category": "ACCOUNT",
+   "text": "what do i have to do to delete my {{Account Type}} account"
+  },
+  {
+   "intent": "delete_account",
+   "category": "ACCOUNT",
+   "text": "find information about the cancellation of a pro account"
+  },
+  {
+   "intent": "delivery_options",
+   "category": "DELIVERY",
+   "text": "do you deliver to {{Delivery Country}}?"
+  },
+  {
+   "intent": "delivery_options",
+   "category": "DELIVERY",
+   "text": "can I place an order from {{Delivery City}}?"
+  },
+  {
+   "intent": "delivery_options",
+   "category": "DELIVERY",
+   "text": "is it possible to place an order from {{Delivery City}}?"
+  },
+  {
+   "intent": "delivery_period",
+   "category": "DELIVERY",
+   "text": "can you give me information about delivery periods?"
+  },
+  {
+   "intent": "delivery_period",
+   "category": "DELIVERY",
+   "text": "I have to check when will my item arrive, I need assistance"
+  },
+  {
+   "intent": "delivery_period",
+   "category": "DELIVERY",
+   "text": "I call to check when my delivery is going to arrive"
+  },
+  {
+   "intent": "edit_account",
+   "category": "ACCOUNT",
+   "text": "I need to edit my user, how could I do it?"
+  },
+  {
+   "intent": "edit_account",
+   "category": "ACCOUNT",
+   "text": "I have to edit the info on my profile, how to do it?"
+  },
+  {
+   "intent": "edit_account",
+   "category": "ACCOUNT",
+   "text": "help to edit the information on my user profile"
+  },
+  {
+   "intent": "get_invoice",
+   "category": "INVOICE",
+   "text": "I have to download the invoice from {{Person Name}}, help me"
+  },
+  {
+   "intent": "get_invoice",
+   "category": "INVOICE",
+   "text": "I don't know what I need to do to get the bill #12588"
+  },
+  {
+   "intent": "get_invoice",
+   "category": "INVOICE",
+   "text": "i want assistance to download the bill from {{Person Name}}"
+  },
+  {
+   "intent": "get_refund",
+   "category": "REFUND",
+   "text": "where do i receive reimbursements of my money"
+  },
+  {
+   "intent": "get_refund",
+   "category": "REFUND",
+   "text": "how to get a rebate of money?"
+  },
+  {
+   "intent": "get_refund",
+   "category": "REFUND",
+   "text": "when will I obtain a rebate of money?"
+  },
+  {
+   "intent": "newsletter_subscription",
+   "category": "SUBSCRIPTION",
+   "text": "wanna know more about my corporate newsletter subscription"
+  },
+  {
+   "intent": "newsletter_subscription",
+   "category": "SUBSCRIPTION",
+   "text": "could you help me to unsubscribe to the company newsletter?"
+  },
+  {
+   "intent": "newsletter_subscription",
+   "category": "SUBSCRIPTION",
+   "text": "I want to know about receiving your company newsletter"
+  },
+  {
+   "intent": "payment_issue",
+   "category": "PAYMENT",
+   "text": "I need assistance solving payment errors"
+  },
+  {
+   "intent": "payment_issue",
+   "category": "PAYMENT",
+   "text": "could ya help me inform of troubles with payments"
+  },
+  {
+   "intent": "payment_issue",
+   "category": "PAYMENT",
+   "text": "want help to inform of an issue with online payments"
+  },
+  {
+   "intent": "place_order",
+   "category": "ORDER",
+   "text": "I try to make an order"
+  },
+  {
+   "intent": "place_order",
+   "category": "ORDER",
+   "text": "where do I buy something?"
+  },
+  {
+   "intent": "place_order",
+   "category": "ORDER",
+   "text": "where do I make a purchase?"
+  },
+  {
+   "intent": "recover_password",
+   "category": "ACCOUNT",
+   "text": "I have a question about lost access keys"
+  },
+  {
+   "intent": "recover_password",
+   "category": "ACCOUNT",
+   "text": "I don't know how I could recover my user profile access key"
+  },
+  {
+   "intent": "recover_password",
+   "category": "ACCOUNT",
+   "text": "I need to reset the PIN code of my account"
+  },
+  {
+   "intent": "registration_problems",
+   "category": "ACCOUNT",
+   "text": "I want assistance to notify of a sign-up error"
+  },
+  {
+   "intent": "registration_problems",
+   "category": "ACCOUNT",
+   "text": "i cant open a profile where do i inform of a sign-up issue"
+  },
+  {
+   "intent": "registration_problems",
+   "category": "ACCOUNT",
+   "text": "can you help me to report a problem with signup?"
+  },
+  {
+   "intent": "review",
+   "category": "FEEDBACK",
+   "text": "wanna leave a review about a product how to do it"
+  },
+  {
+   "intent": "review",
+   "category": "FEEDBACK",
+   "text": "assistance to leave a comment for a service"
+  },
+  {
+   "intent": "review",
+   "category": "FEEDBACK",
+   "text": "I have got to leave some feedback for your services, help me"
+  },
+  {
+   "intent": "set_up_shipping_address",
+   "category": "SHIPPING",
+   "text": "where do I enter the secondary shipping address?"
+  },
+  {
+   "intent": "set_up_shipping_address",
+   "category": "SHIPPING",
+   "text": "I try to set up the delivery address"
+  },
+  {
+   "intent": "set_up_shipping_address",
+   "category": "SHIPPING",
+   "text": "I need assistance to set up a secondary shipping address"
+  },
+  {
+   "intent": "switch_account",
+   "category": "ACCOUNT",
+   "text": "what do I need to do to switch to the {{Account Category}} account?"
+  },
+  {
+   "intent": "switch_account",
+   "category": "ACCOUNT",
+   "text": "what do I need to do to switch to the pro account?"
+  },
+  {
+   "intent": "switch_account",
+   "category": "ACCOUNT",
+   "text": "I want help to use the {{Account Category}} account"
+  },
+  {
+   "intent": "track_order",
+   "category": "ORDER",
+   "text": "can ya help me to see the ETA of purchase {{Order Number}}"
+  },
+  {
+   "intent": "track_order",
+   "category": "ORDER",
+   "text": "what do i have to do to locate purchase {{Order Number}}"
+  },
+  {
+   "intent": "track_order",
+   "category": "ORDER",
+   "text": "i have got to see the current status of order {{Order Number}}"
+  },
+  {
+   "intent": "track_refund",
+   "category": "REFUND",
+   "text": "I am waiting for a refund of {{Refund Amount}} dollars"
+  },
+  {
+   "intent": "track_refund",
+   "category": "REFUND",
+   "text": "help checking if there is anything wrong with the refund"
+  },
+  {
+   "intent": "track_refund",
+   "category": "REFUND",
+   "text": "I expect a refund of {{Refund Amount}} dollars"
+  }
+ ],
+ "docs": [
+  {
+   "intent": "cancel_order",
+   "category": "ORDER",
+   "text": "1. Sign into Your Account: Please log in to your {{Online Company Portal Info}} using your credentials.\n2. Access Your Order History: Once logged in, navigate to the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section.\n3. Find the Relevant Order: Look for the purchase associated with the order number {{Order Number}}. Click on it to view the order details.\n4. Initiate Cancellation: Within the order details, you should see an option to '{{Online Order Interaction}}'. Please click on it to proceed with the cancellation.\n5. Confirm the Cancellation: Follow the instructions presented on the screen to confirm the cancellation request.\n6. Payment and Refund: Once the cancellation is successful, you will receive the necessary guidance on any pending payments or refunds.\n\nRemember, you can reach out to our dedicated support team at any time during {{Customer Support Hours}} by calling {{Customer Support Phone Number}} or utilizing the Live Chat feature on our {{Website URL}}. We are committed to assisting you throughout this process and ensuring your satisfaction."
+  },
+  {
+   "intent": "change_order",
+   "category": "ORDER",
+   "text": "1. Log in to your account on our website.\n2. Go to the \"My Orders\" section.\n3. Locate the order with the number #{{Order Number}}.\n4. Click on the \"Edit Order\" button or link associated with that order.\n5. You will be directed to a page where you can add, remove, or modify items in your order.\n6. Once you have made the necessary changes, review and confirm your updated order details.\n7. Finally, proceed to the payment and checkout process, if applicable.\n\nPlease note that the availability of certain editing options may depend on various factors, such as the order status and the specific products involved. If you encounter any difficulties or have further questions, feel free to reach out to our customer support team for personalized assistance. We're always happy to help you with any modifications you need for your order."
+  },
+  {
+   "intent": "change_shipping_address",
+   "category": "SHIPPING",
+   "text": "1. Log in to your account on our website or mobile app.\n2. Navigate to the \"My Account\" or \"Account Settings\" section.\n3. Look for the \"Shipping Address\" or \"Delivery Address\" option and click on it.\n4. Edit the existing address or add a new address by providing all the necessary details such as street name, city, state, and zip code.\n5. Save the changes and make sure to double-check the updated address for accuracy.\n\nIf you encounter any difficulties while modifying your shipping address, please feel free to reach out to our customer support team. We are available 24/7 to assist you with any issues or concerns you may have."
+  },
+  {
+   "intent": "check_cancellation_fee",
+   "category": "CANCEL",
+   "text": "I'm happy to help! To check the cancellation charges, please follow these steps: \n1. Log in to your online account on our website.\n2. Navigate to the \"Account Summary\" or \"Billing\" section.\n3. Look for the \"Fees and Charges\" or \"Cancellation Charges\" subsection.\n4. Click on it to view the detailed information about the cancellation fees applicable to your account.\nIf you need any further assistance, feel free to reach out to our customer support team."
+  },
+  {
+   "intent": "check_invoice",
+   "category": "INVOICE",
+   "text": "1. Log in to your account on our website.\n2. Navigate to the \"Billing\" or \"Invoices\" section.\n3. Look for the option to search or filter invoices.\n4. Enter the invoice number #{{Invoice Number}} into the search or filter field.\n5. Click on the search or filter button.\n6. Your bill with the number #{{Invoice Number}} should now be displayed on the screen.\n\nIf you encounter any difficulties or have further questions, please don't hesitate to let me know. I'm here to assist you every step of the way."
+  },
+  {
+   "intent": "check_payment_methods",
+   "category": "PAYMENT",
+   "text": "1. **Credit/Debit Card:** We accept all major credit and debit cards, including Visa, Mastercard, and American Express, ensuring a seamless and secure transaction experience.\n\n2. **PayPal:** Our integration with PayPal allows you to make payments using your PayPal account, offering a widely recognized and trusted method.\n\n3. **Bank Transfer:** You can choose to make payments through bank transfer to directly transfer funds from your bank account to ours. This option provides flexibility and convenience.\n\n4. **Digital Wallets:** We also support popular digital wallet options like Apple Pay and Google Pay, enabling you to make payments quickly and easily using your mobile device.\n\nIf you require further information or assistance with any of these payment modalities, please don't hesitate to let me know. Our team is here to guide you through the process and ensure a smooth payment experience."
+  },
+  {
+   "intent": "check_refund_policy",
+   "category": "REFUND",
+   "text": "1. **Product/Service Defect:** If you receive a defective product or a service that doesn't meet its description, you generally qualify for a refund.\n\n2. **Cancellation within Grace Period:** If you change your mind about a purchase and cancel within the grace period, you are typically eligible for a refund.\n\n3. **Unauthorized Charges:** If you notice any charges on your account that you did not authorize, we will investigate and assist you in obtaining a refund.\n\n4. **Event Cancellation:** If you bought tickets for an event that gets canceled and isn't rescheduled, you would usually be eligible for a refund.\n\n5. **Duplicate Charges:** If you are charged multiple times for the same item, please notify us, and we will rectify the situation promptly.\n\n6. **Non-receipt of Goods:** If your purchased product has not arrived within the expected timeframe, you may qualify for a refund.\n\nPlease keep in mind that refund policies may vary between vendors or service providers. It's always a good idea to review their terms and conditions or reach out to them directly for specific information. If you have any concerns about a particular order, please provide me with the necessary details, such as the {{Order Number}}, and I'll be more than happy to assist you further.\n\nIs there anything else I can help you with today?"
+  },
+  {
+   "intent": "complaint",
+   "category": "FEEDBACK",
+   "text": "I realized you're unsure about the process of making a complaint against our company, and I'm here to guide you through it. Making a complaint is essential as it helps us improve our services and rectify any issues you might have faced. To initiate a complaint, you can start by reaching out to our customer service department. They will provide you with the necessary channels, such as phone, email, or an online complaint form, where you can submit your complaint. It's important to include specific details about your experience and any supporting evidence you may have. This will assist us in thoroughly understanding the situation and taking appropriate actions to address your concerns. Our dedicated team will carefully review your complaint and work towards resolving the issue as quickly as possible. Rest assured that your feedback is highly valued and will be treated with the utmost seriousness. Thank you for bringing your concerns to our attention, and we appreciate your patience throughout this process."
+  },
+  {
+   "intent": "contact_customer_service",
+   "category": "CONTACT",
+   "text": "Always good to connect! I'm attuned to the fact that you have a pressing need to contact our customer assistance. Rest assured, we are here to help you. The quickest way to reach our customer support team is by visiting our website and navigating to the \"Contact Us\" page. There, you will find multiple options to connect with us, such as phone, email, or live chat. If you prefer email, you can send your query to {{Customer Support Email}}. Our dedicated team is ready to assist you with any questions or concerns you may have. Let us know how we can be of help to you!"
+  },
+  {
+   "intent": "contact_human_agent",
+   "category": "CONTACT",
+   "text": "To talk with an operator, you have a few options. One way is to reach out to our customer support team directly by phone at {{Customer Support Phone Number}}. They are available {{Customer Support Hours}} to assist you. Alternatively, you can visit our website at {{Website URL}} and look for the \"Contact Us\" or \"Support\" section, where you may find a Live Chat feature that connects you with an operator in real-time.\n\nPlease let me know if you need any further assistance or if there's anything else I can do to help. Your satisfaction is our top priority, and we are here to support you every step of the way."
+  },
+  {
+   "intent": "create_account",
+   "category": "ACCOUNT",
+   "text": "1. Visit our website at {{Website URL}}.\n2. Click on the \"Sign Up\" or \"Register\" button at the top right corner of the page.\n3. Fill in your personal information, such as your full name, email address, and password. Don't worry, we prioritize the security of your data.\n4. Choose the \"{{Account Category}}\" option when prompted to select your account type.\n5. Review the terms and conditions, and if you agree, click on the \"Register\" button.\n6. Congratulations! You've successfully registered for a {{Account Category}} account. You can now access exclusive features and benefits.\n\nIf you encounter any difficulty during the registration process or have further questions, please don't hesitate to let me know. I'm here to ensure a smooth and delightful experience for you."
+  },
+  {
+   "intent": "delete_account",
+   "category": "ACCOUNT",
+   "text": "1. Log in to your account on our website using your username and password.\n2. Navigate to the account settings or profile section.\n3. Look for the option to manage your subscription or close your account.\n4. Click on the option to close your account and carefully follow the on-screen instructions.\n5. You may be asked to provide additional information or confirm your decision.\n6. Once you've completed the steps, your {{Account Type}} account will be closed within {{Account Closure Timeframe}}.\n\nPlease note that closing your {{Account Type}} account will result in the permanent deletion of your account data, and this action cannot be reversed. If you have any remaining funds or subscriptions associated with your account, our customer support team will guide you through the necessary steps to ensure a smooth transition.\n\nIf you encounter any difficulties during the process or have further questions, please don't hesitate to let us know. Our dedicated customer support team is here to assist you every step of the way."
+  },
+  {
+   "intent": "delivery_options",
+   "category": "DELIVERY",
+   "text": "1. Standard Shipping: This is our most popular shipping method, with an estimated delivery time of {{Date Range}} business days. It is perfect for those who don't need their items urgently.\n\n2. Expedited Shipping: If you're in a hurry to receive your items, expedited shipping is the way to go. With an estimated delivery time of {{Date Range}} business days, you can rest assured that your package will arrive promptly.\n\n3. Overnight Shipping: For those who need their items as soon as possible, we offer overnight shipping. This ensures that your package will arrive on your doorstep the next business day.\n\n4. International Shipping: Are you located outside of our domestic delivery zones? No worries! We offer international shipping to select countries, allowing you to receive your items no matter where you are.\n\n5. In-Store Pickup: If you prefer a more hands-on approach, you can choose the option of in-store pickup. This allows you to collect your items directly from our store, saving you time and providing added convenience.\n\nRemember, our shipping options and estimated delivery times may vary based on your location and the items you choose. If you have any specific questions or concerns, feel free to reach out. We're here to ensure your satisfaction every step of the way!"
+  },
+  {
+   "intent": "delivery_period",
+   "category": "DELIVERY",
+   "text": "We understand your curiosity about tracking the progress of your product and knowing its estimated arrival time. To check the estimated delivery time, you can visit the order tracking page on our website. Simply navigate to the \"Orders\" section in your account, find the specific order, and you will be able to view the expected delivery date. If you have any trouble accessing this information, our customer support team will be more than happy to assist you. Just reach out to them through the Live Chat on our website or give them a call at our customer support phone number. We are here to help you throughout the process and ensure a smooth delivery experience."
+  },
+  {
+   "intent": "edit_account",
+   "category": "ACCOUNT",
+   "text": "To edit the information on your user profile, you can follow these steps:\n1. Log into your account on our website or mobile app.\n2. Navigate to the \"Profile\" or \"Account Settings\" section.\n3. Look for the option to edit your information, such as your name, contact details, or preferences.\n4. Make the desired changes and save them.\n5. Double-check the updated information to ensure everything is accurate.\n\nIf you encounter any issues or need further assistance during the process, feel free to reach out to our dedicated customer support team. They are available {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat on our website at {{Website URL}}.\n\nRemember, while making any changes, it's important to consider the privacy and security of your information. Keep your login credentials confidential and avoid sharing sensitive data with anyone.\n\nWishing you a smooth and successful experience in editing your user profile!"
+  },
+  {
+   "intent": "get_invoice",
+   "category": "INVOICE",
+   "text": "To access your bill {{Invoice Number}}, you can follow these simple steps:\n1. Log in to your account on our website.\n2. Go to the \"Billing\" section or navigate to your account settings.\n3. Look for the \"Invoices\" or \"Bill History\" tab.\n4. Click on it to view your invoices.\n5. Search or filter for invoice number {{Invoice Number}}.\n6. Click on the invoice to view the details, download, or print it.\n\nIf you encounter any difficulties along the way or have any additional questions, please don't hesitate to let me know. I'm here to help ensure your successful retrieval of the bill."
+  },
+  {
+   "intent": "get_refund",
+   "category": "REFUND",
+   "text": "I've ascertained that you need assistance in requesting a reimbursement, and I'm here to guide you through the process. To start, it's essential to gather all the necessary information and documents related to your purchase or transaction. This may include receipts, order numbers, and any relevant communication or documentation. Once you have everything in order, it's best to reach out directly to the company or individual responsible for the refund. You can do this by contacting their customer support team through phone, email, or live chat. Clearly explain your situation and provide all the relevant details regarding your request. It's crucial to remain calm and polite throughout the interaction, as this will help facilitate a positive resolution. Remember, persistence may be necessary, but always maintain professionalism and advocate for your rights. If you encounter any difficulties or require further guidance during the process, please don't hesitate to reach out to me. Together, we'll work towards getting the reimbursement you deserve."
+  },
+  {
+   "intent": "newsletter_subscription",
+   "category": "SUBSCRIPTION",
+   "text": "Thanks for dropping us a line and expressing your interest in signing up for our corporate newsletter! We're excited to have you join our community and stay updated on all the latest news and updates. To get started with the subscription process, please provide us with the email address you'd like to use for receiving the newsletter. Rest assured, we value your privacy and ensure that your information will be treated with the highest level of security. Once you've subscribed, you can expect to receive regular newsletters packed with valuable content, offers, and exclusive updates tailored to your interests. We truly appreciate your decision to be a part of our newsletter family, and we look forward to keeping you informed and engaged!"
+  },
+  {
+   "intent": "payment_issue",
+   "category": "PAYMENT",
+   "text": "1. Call our dedicated helpline at {{Customer Support Phone Number}}. Our representatives are available {{Customer Support Hours}} to assist you with any payment problems you have.\n\n2. Visit our website at {{Website URL}} and go to the \"Contact Us\" page. You can fill out the form with the details of your payment issue, and our team will get back to you as soon as possible.\n\n3. Send an email to {{Customer Support Email}} with a clear description of the payment problem you encountered. Our support team will review your email and respond with a solution or further instructions.\n\nRest assured, our team will promptly address the issues you've reported and assist you in resolving them. Thank you for bringing this to our attention, and we apologize for any inconvenience this may have caused."
+  },
+  {
+   "intent": "place_order",
+   "category": "ORDER",
+   "text": "1. Browse our website/catalog: Explore our wide range of products and find the one that suits your needs.\n2. Select the product: Click on the product to view its details and specifications.\n3. Add to cart: If you decide to purchase the product, click on the \"Add to Cart\" button.\n4. Proceed to checkout: Once you have added all the products you want to buy, click on the shopping cart icon and select \"Proceed to Checkout.\"\n5. Enter delivery details: Provide your shipping address and other required information.\n6. Choose payment method: Select a payment method that is convenient for you, such as credit card, debit card, or online payment options.\n7. Review and confirm your order: Double-check the product details, delivery address, and payment information before completing the purchase.\n8. Place the order: Click on the \"Place Order\" button to confirm your purchase.\n\nIf you encounter any issues during the process or have any further questions, feel free to reach out to our customer support team. We are here to assist you and ensure a smooth and enjoyable buying experience. Happy shopping!"
+  },
+  {
+   "intent": "recover_password",
+   "category": "ACCOUNT",
+   "text": "1. First, navigate to the \"{{Login Page URL}}\" of our platform.\n2. Look for the option called \"{{Forgot PIN}}\" and click on it.\n3. You may be asked to provide some authentication details to verify your identity. Please follow the on-screen instructions and enter the required information accurately.\n4. Once your identity is verified, you should receive step-by-step instructions on how to reset your PIN via email or SMS, depending on your preferences and account settings. Make sure to check both your inbox and spam/junk folders.\n5. Follow the instructions provided in the email or SMS to reset your PIN. Choose a strong and memorable PIN that meets our security requirements.\n6. After successfully resetting your PIN, you should be able to log in to your user account using the new PIN.\n\nIf you encounter any issues or have any further questions, please don't hesitate to reach out to me for immediate assistance. Your account security and satisfaction are our top priorities, and we're committed to resolving this for you as quickly as possible."
+  },
+  {
+   "intent": "registration_problems",
+   "category": "ACCOUNT",
+   "text": "Thank you for bringing this to our attention. We understand that encountering difficulties during the sign-up process can be frustrating, and we truly appreciate your willingness to report the problems you've experienced. Your feedback is invaluable to us, as it enables us to identify and address any issues that may affect the sign-up process for our users. Could you please provide us with more details about the specific problems you encountered? Your input will help us investigate and resolve these issues promptly. We are committed to improving our sign-up process and ensuring that all users have a smooth and seamless experience. Thank you once again for reaching out to us, and we look forward to assisting you with resolving these sign-up problems."
+  },
+  {
+   "intent": "review",
+   "category": "FEEDBACK",
+   "text": "Firstly, thank you so much for taking the time to provide us with your valuable feedback! We deeply appreciate your willingness to share your experiences and thoughts about our company. Your feedback plays a crucial role in helping us understand what we are doing well and identify areas where we can improve. To submit your feedback, you can visit our website and navigate to the \"Contact Us\" or \"Feedback\" page. There, you will find a form or contact information to reach out to our dedicated team who will assist you in submitting your feedback. We genuinely look forward to hearing your thoughts and working towards enhancing your experience with our company. If you need any further assistance or have any additional questions, please don't hesitate to let me know!"
+  },
+  {
+   "intent": "set_up_shipping_address",
+   "category": "SHIPPING",
+   "text": "1. Double-check the information you've entered for the new delivery address, ensuring that all details, such as the street name, unit number, city, and postal code, are accurate.\n\n2. Verify that the format of the address you're entering is correct. Make sure to include all the necessary information required for your delivery, such as building numbers, apartment numbers, or any other relevant details.\n\n3. Clear your browser cache and cookies and try accessing the address setup page again. Sometimes, temporary data stored in your browser can interfere with the process.\n\n4. If you're using a mobile app, make sure you've updated the app to the latest version. Outdated versions of the app can sometimes cause compatibility issues.\n\n5. If the issue persists, try accessing the address setup page from a different device or browser to see if the problem is device-specific.\n\n6. If none of the above steps solve the problem, please reach out to our customer support team at {{Customer Support Phone Number}} or through the Live Chat on our website at {{Website URL}}. They have access to additional tools and resources that can assist in resolving this issue.\n\nI apologize for the inconvenience caused, and I appreciate your patience. We'll work together to ensure your delivery address is set up correctly."
+  },
+  {
+   "intent": "switch_account",
+   "category": "ACCOUNT",
+   "text": "1. Access Your Account: Begin by signing in to our platform using your credentials.\n2. Profile Management: Once logged in, navigate to your '{{Settings}}' or '{{Profile}}' section.\n3. Understanding {{Account Category}}: Within this section, you'll find detailed information about the features and limitations of the {{Account Category}} profile.\n4. Leveraging {{Account Category}} Features: Explore the various functionalities available in the {{Account Category}} profile, such as limited access to premium content, basic analytics, and the ability to connect with a certain number of users.\n5. Assistance and Support: If you have any questions or encounter difficulties while using the {{Account Category}} profile, don't hesitate to reach out to our dedicated customer support team. They are available {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat on our website at {{Website URL}}.\n\nRemember, our friendly support team is always here to assist you. Enjoy your experience with our {{Account Category}} profile and make the most out of its valuable features!"
+  },
+  {
+   "intent": "track_order",
+   "category": "ORDER",
+   "text": "1. Visit our website at {{Website URL}}.\n2. Log in to your account using your credentials.\n3. Navigate to the \"Order History\" or \"Track Order\" section.\n4. Enter the purchase number {{Order Number}} in the designated field.\n5. Click on the \"Check Status\" or \"Track\" button.\n\nBy following these steps, you'll be able to see the real-time status of your purchase, including estimated delivery dates, shipping updates, and any other relevant information. If you encounter any difficulties or have further inquiries, feel free to reach out to our customer support team, available {{Customer Support Hours}}, either through Live Chat on our website or by calling {{Customer Support Phone Number}}. We're here to assist you in every way we can!"
+  },
+  {
+   "intent": "track_refund",
+   "category": "REFUND",
+   "text": "Thank you for your message to us for assistance with checking the status of your rebate. I understand how important it is for you to stay informed about the progress of your reimbursement. Let me assure you that I'm here to help. To provide you with the most accurate and up-to-date information, I just need a few details. Could you please provide me with the following information: \n1. Your full name\n2. The date when you submitted your rebate request\n3. Any reference number or confirmation email associated with your rebate\n\nOnce I have this information, I will promptly look into the status of your rebate and provide you with an update. Thank you for your cooperation, and I appreciate your patience as we work together to resolve this matter."
+  }
+ ]
+}

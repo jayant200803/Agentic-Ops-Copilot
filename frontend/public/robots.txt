@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /app
+
+Sitemap: https://agentic-ops-copilot.vercel.app/sitemap.xml
