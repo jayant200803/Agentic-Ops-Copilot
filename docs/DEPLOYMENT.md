@@ -2,7 +2,7 @@
 
 ```
 Frontend (static React)   ->  Vercel
-Backend + MCP (Docker)    ->  Hugging Face Spaces   (or any Docker host)
+Backend + MCP (Docker)    ->  Render                (or any Docker host)
 Database + sign-in        ->  Supabase (Postgres + pgvector + Auth)
 LLM                       ->  Groq (any OpenAI-compatible API works)
 ```
@@ -33,35 +33,35 @@ password the third.
 6. Authentication -> URL Configuration: **Site URL** = your Vercel address; add `https://<your-vercel-address>/app`
    to **Redirect URLs**.
 
-## 2. Backend -> Hugging Face Spaces (Docker)
-1. New Space, SDK **Docker**. Push the contents of `backend/` as the Space repository (`Dockerfile` and `README.md`
-   with its front matter must be at the root). The container listens on port 7860.
-2. Settings -> Variables and secrets.
+## 2. Backend -> Render (Docker)
+1. New -> **Web Service**, connect the GitHub repository. Set **Root Directory** = `backend`, **Language** = Docker,
+   instance type **Free** (512 MB RAM is enough: the app plus its embedding model run inside it). Render provides
+   `PORT`; the Dockerfile already listens on it. Pick the region nearest your Supabase project.
+2. Add these **Environment Variables** (Render's "Add from .env" accepts them pasted as `NAME=value` lines):
 
-   **Secrets**
    | Name | Value |
    |---|---|
-   | `DATABASE_URL` | the Supabase session-pooler string from step 1.3 |
+   | `DATABASE_URL` | the Supabase session-pooler string from step 1.3, with `?sslmode=require` |
    | `LLM_API_KEY` | your Groq (or other provider) key |
    | `MCP_SECRET` | the random string from step 0 |
+   | `SUPABASE_URL` | `https://<ref>.supabase.co` (the backend verifies sign-in tokens against this project's public keys) |
+   | `APP_ENV` | `production` (the app then refuses to start unless sign-in, `MCP_SECRET` and `CORS_ORIGINS` are set) |
+   | `CORS_ORIGINS` | your exact Vercel address, `https://...`, no trailing slash (comma-separate several). Use a placeholder such as `https://example.com` until Vercel gives you the real one, then update it. |
    | `SMTP_PASSWORD` | only if you send real email |
 
-   **Variables**
-   | Name | Value |
-   |---|---|
-   | `APP_ENV` | `production` (the app then refuses to start unless sign-in, `MCP_SECRET` and `CORS_ORIGINS` are set) |
-   | `SUPABASE_URL` | `https://<ref>.supabase.co` (the backend verifies sign-in tokens against this project's public keys) |
-   | `CORS_ORIGINS` | your exact Vercel address, `https://...`, no trailing slash (comma-separate several) |
-   | `LLM_MODEL` | e.g. `openai/gpt-oss-120b` |
-   | `AI_DISCLOSURE`, `RETENTION_DAYS` | keep both set (the example file has the defaults: a blank `RETENTION_DAYS` stops the app starting) |
+   The model, LLM address, `AI_DISCLOSURE` and `RETENTION_DAYS` have working defaults: leave them unset (do not set
+   `RETENTION_DAYS` to an empty value). Leave `MCP_URL` unset: the agent calls the tool server inside the same container.
+   Put letters and digits only in the database password, or URL-encode any symbol, otherwise the connection string breaks.
+3. Wait for the build, then open `https://<service>.onrender.com/health` (should say ok) and `/health/deep` (database ok).
+   `password authentication failed` in the logs means the password in `DATABASE_URL` is not the one Supabase has.
 
-   Leave `MCP_URL` unset: the agent calls the tool server inside the same container.
-3. Wait for the build, then open `https://<space>.hf.space/health` (should say ok) and `/health/deep` (database ok).
+Hosting alternatives: Hugging Face Spaces no longer offers free Docker Spaces (a paid plan is required), so this guide
+uses Render's free plan. Any Docker host works because the image is plain Docker.
 
 ## 3. Frontend -> Vercel
 1. Import the repository, **Root Directory** = `frontend`.
 2. Environment variables (these are baked in at build time: change one and you must **redeploy**):
-   - `VITE_API_URL` = the Space address (`https://<space>.hf.space`), no trailing slash
+   - `VITE_API_URL` = the backend address (`https://<service>.onrender.com`), no trailing slash
    - `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` = the project URL and publishable key
    - optional `VITE_GA_ID`
 3. Deploy. `vercel.json` already sets the build. Every page has its own HTML file, so refreshing any URL works.
@@ -69,9 +69,10 @@ password the third.
    to your real domain, then redeploy.
 
 ## 4. Keep it awake
-Free hosts sleep or pause when idle, which looks like "the project stopped working".
-- Create a free uptime monitor (for example UptimeRobot) that requests `https://<space>.hf.space/health/deep`
-  every 5 minutes. It keeps the Space awake and, because the request reaches the database, helps keep a free
+Free hosts sleep or pause when idle (Render's free plan sleeps after about 15 minutes), which looks like "the
+project stopped working".
+- Create a free uptime monitor (for example UptimeRobot) that requests `https://<service>.onrender.com/health/deep`
+  every 5 minutes. It keeps the service awake and, because the request reaches the database, helps keep a free
   Supabase project from pausing. Check Supabase's current inactivity policy.
 - Cold starts still take a while. For the weeks you are interviewing, an always-on plan is worth it.
 
@@ -82,7 +83,7 @@ investigations. When it runs out the app says it is busy. Add a payment method (
 ## 6. Check it from the outside
 ```
 cd backend
-python -m scripts.smoke_test --frontend https://<vercel-address> --backend https://<space>.hf.space --production
+python -m scripts.smoke_test --frontend https://<vercel-address> --backend https://<service>.onrender.com --production
 ```
 Every line must say PASS (pages open, backend and database up, CORS correct, every private endpoint refuses
 strangers, the tool server refuses strangers, API docs hidden). Re-run it any time something seems wrong; the failing

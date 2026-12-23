@@ -10,7 +10,7 @@ Not a chatbot — a multi-step actor with a human in the loop.
 ```mermaid
 flowchart LR
   U[User / Browser] -->|HTTPS| FE[React SSG + SPA on Vercel]
-  FE -->|POST /api/chat SSE| BE[FastAPI on HF Spaces]
+  FE -->|POST /api/chat SSE| BE[FastAPI on Render]
   subgraph BE[FastAPI container]
     API[REST + SSE] --> AG[LangGraph agent]
     AG -->|MCP over HTTP| MCP[FastMCP server /mcp]

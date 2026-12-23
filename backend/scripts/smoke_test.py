@@ -1,6 +1,6 @@
 """Check a running deployment from the outside, the way a visitor (or a stranger) would see it.
 
-    python -m scripts.smoke_test --frontend https://your-app.vercel.app --backend https://you-space.hf.space --production
+    python -m scripts.smoke_test --frontend https://your-app.vercel.app --backend https://your-backend.onrender.com --production
 
 Run it right after deploying and any time something seems off. Exit code 0 = every check passed.
 Standard library only, so it runs anywhere.

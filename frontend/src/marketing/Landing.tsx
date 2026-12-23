@@ -13,7 +13,7 @@ const FAQ = [
   { q: "Is it a chatbot?", a: "No. It takes multi-step actions — reading tickets, checking policy, proposing fixes — not just answering questions." },
   { q: "Does it act on its own?", a: "Only if you allow it. By default every write action waits for your approval. After you have approved the same kind of reply many times in a row, you can choose to let that kind go through automatically. You can turn it off at any time, and every automatic decision is logged." },
   { q: "What is MCP?", a: "The Model Context Protocol — an open standard for giving AI tools. The same tool server works with any MCP client." },
-  { q: "What does it cost to run?", a: "It's built entirely on free tiers: Groq, Supabase, Hugging Face Spaces, Vercel and Langfuse." },
+  { q: "What does it cost to run?", a: "It's built entirely on free tiers: Groq, Supabase, Render, Vercel and Langfuse." },
 ];
 
 const FEATURES = [

@@ -13,7 +13,7 @@ Add the server to your client's MCP configuration (for most desktop apps this is
     "agentic-ops": {
       "command": "npx",
       "args": [
-        "-y", "mcp-remote", "https://<your-space>.hf.space/mcp",
+        "-y", "mcp-remote", "https://<your-backend>.onrender.com/mcp",
         "--header", "Authorization: Bearer <MCP_SECRET>"
       ]
     }

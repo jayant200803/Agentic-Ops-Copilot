@@ -6,6 +6,46 @@ decision** before any write action, then executes and logs everything. Not a cha
 
 > Investigates tickets · cites its sources · proposes a fix — and you decide what runs.
 
+**Live demo:** https://agentic-ops-copilot.vercel.app (sign in with Google). The demo runs on free plans, so the
+first page load can take up to a minute and the AI has a daily request limit.
+
+## In plain English
+
+**The problem.** A support team gets a flood of tickets. For each one, someone has to read it, look up the customer,
+find the right company policy, write a reply, and log what they did. It is slow, repetitive work, and mistakes are
+easy to make.
+
+**What this does.** You open a ticket and ask the assistant to look into it. It reads the ticket, checks the
+customer's history, searches your own policy documents, and writes a reply that points to the exact policy it used.
+
+**What it does not do.** It does not send anything on its own. Every reply stops at a screen where a person
+reads it and chooses **Approve**, **Edit** or **Reject**. Each decision is saved with who made it. After a person has
+approved the same kind of reply five times in a row, they can *choose* to let that kind go through without a click,
+and they can turn that off at any time.
+
+```
+  A ticket arrives
+        |
+        v
+  The assistant reads it, looks up the customer,
+  and searches the company's policy documents
+        |
+        v
+  It drafts a reply and shows which policy it used
+        |
+        v
+  A PERSON reads it:   Approve   |   Edit   |   Reject
+        |
+        v
+  Only now is the reply sent, and the decision is recorded
+```
+
+**Can I trust it?** Before turning it loose you can run a **backtest**: it goes through a sample of your open tickets
+*without sending anything* and reports what it would have done. See [docs/TRUST.md](docs/TRUST.md) for what is
+logged, what is not promised, and the known limits.
+
+A short video walkthrough will be added here.
+
 ## What makes it different
 1. **Multi-step actions**, not Q&A — a stateful LangGraph agent.
 2. **Human-in-the-loop** — approve, **edit** or reject every write action; edits are recorded.
@@ -34,7 +74,7 @@ decision** before any write action, then executes and logs everything. Not a cha
 ## Tech stack (free tier)
 MCP (FastMCP) · LangGraph · Groq (OpenAI-compatible) · FastAPI + SSE ·
 Supabase (Postgres/pgvector/Auth) · Langfuse · React + Vite + Tailwind +
-shadcn/ui + vite-react-ssg · Vercel + Hugging Face Spaces.
+shadcn/ui + vite-react-ssg · Vercel (frontend) + Render (backend, Docker).
 
 ## Repo layout
 ```
@@ -81,8 +121,8 @@ python -m evals.run_evals       # task-resolution eval suite (needs LLM key)
 ```
 
 ## Deploy
-See `docs/DEPLOYMENT.md` — Vercel (frontend) + Hugging Face Spaces (backend) +
-Supabase (DB) + Langfuse (tracing), all free tier, with scale-to-zero hardening.
+See `docs/DEPLOYMENT.md` — Vercel (frontend) + Render (backend, Docker) +
+Supabase (DB) + Langfuse (tracing), all on free plans, with scale-to-zero hardening.
 
 ## Status
 - **Phase 1–3: complete** — core app, approvals, tracing, evals, security,
@@ -91,5 +131,5 @@ Supabase (DB) + Langfuse (tracing), all free tier, with scale-to-zero hardening.
   voice mode designed (`docs/VOICE.md`), not yet implemented.
 - **Trust layer (Phase 5):** edit-before-approve, sourced replies, shadow mode, earned autonomy,
   edit-to-learn, bulk replies, audit export, AI disclosure, opt-in retention. See `docs/TRUST.md`.
-- **Remaining manual steps:** point `SITE.url`/env to your real domain, submit the
-  sitemap to Search Console, set production secrets.
+- **Deployed:** frontend on Vercel, backend on Render, database and sign-in on Supabase. Remaining: submit the
+  sitemap to Search Console.
